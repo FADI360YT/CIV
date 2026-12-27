@@ -1,0 +1,6 @@
+{
+  "name": "Britain Unfolded",
+  "description": "Interactive visual guide to seven British civilization lectures in clear A2/B1 English with tap-to-explain vocabulary, Arabic translations, interactive maps, timelines, flashcards, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
